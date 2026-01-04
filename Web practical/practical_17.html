@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Listener</title>
+    <style>
+        #box {
+            width: 200px;
+            height: 100px;
+            background-color: lightgreen;
+            text-align: center;
+            line-height: 100px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Event Listener Demo</h2>
+
+<button id="btnAdd">Add Mouse Event</button>
+<button id="btnRemove">Remove Mouse Event</button>
+
+<br><br>
+
+<input type="text" id="textBox" placeholder="Type something">
+
+<div id="box">Hover Me</div>
+
+<p id="output"></p>
+
+<script>
+    var box = document.getElementById("box");
+    var output = document.getElementById("output");
+
+    // Mouse event function
+    function changeText() {
+        output.innerHTML = "Mouse is over the box";
+    }
+
+    // Add event listener
+    document.getElementById("btnAdd").addEventListener("click", function() {
+        box.addEventListener("mouseover", changeText);
+        alert("Mouse event added");
+    });
+
+    // Remove event listener
+    document.getElementById("btnRemove").addEventListener("click", function() {
+        box.removeEventListener("mouseover", changeText);
+        output.innerHTML = "";
+        alert("Mouse event removed");
+    });
+
+    // Keyboard event
+    document.getElementById("textBox").addEventListener("keyup", function() {
+        output.innerHTML = "You typed: " + this.value;
+    });
+</script>
+
+</body>
+</html>

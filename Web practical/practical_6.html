@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Types with Paragraphs and Links</title>
+
+    <!-- 
+        EXTERNAL CSS (Normally written in a separate CSS file)
+        Included here for demonstration
+    -->
+    <style>
+        /* External CSS simulation */
+        body {
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: navy;
+            text-align: center;
+        }
+
+        .content {
+            border: 2px solid black;
+            padding: 15px;
+            margin: 20px;
+            background-color: white;
+        }
+
+        a {
+            color: blue;
+            text-decoration: none;
+        }
+    </style>
+
+    <!-- INTERNAL CSS -->
+    <style>
+        p {
+            color: green;
+            font-size: 16px;
+        }
+
+        .important {
+            background-color: lightyellow;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- External CSS applied -->
+    <h1>Web Development Basics</h1>
+
+    <div class="content">
+
+        <!-- Internal CSS applied -->
+        <p class="important">
+            Web development is the process of creating websites using HTML, CSS, and JavaScript.
+        </p>
+
+        <p>
+            HTML is used to structure the content of a webpage, while CSS is used for styling.
+        </p>
+
+        <!-- Inline CSS applied -->
+        <p style="color: red; font-weight: bold;">
+            JavaScript makes websites interactive.
+        </p>
+
+        <!-- Links -->
+        <p>
+            Learn more about HTML:
+            <a href="https://www.w3schools.com/html/" target="_blank">
+                Click here
+            </a>
+        </p>
+
+        <!-- Inline CSS on link -->
+        <p>
+            Visit CSS tutorial:
+            <a href="https://www.w3schools.com/css/" 
+               style="color: red; text-decoration: underline;">
+                CSS Tutorial
+            </a>
+        </p>
+
+    </div>
+
+</body>
+</html>
+

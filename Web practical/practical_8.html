@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors Demonstration</title>
+
+    <style>
+        /* ============================= */
+        /* 1. UNIVERSAL SELECTOR (*)     */
+        /* Applies to all elements       */
+        /* ============================= */
+        * {
+            font-family: Arial, sans-serif;
+        }
+
+        /* ============================= */
+        /* 2. CLASS SELECTOR (.class)    */
+        /* Used for multiple elements    */
+        /* ============================= */
+        .box {
+            background-color: #e3f2fd;
+            padding: 15px;
+            margin: 15px;
+            border: 2px solid #2196f3;
+        }
+
+        /* ============================= */
+        /* 3. ID SELECTOR (#id)          */
+        /* Used for a unique element     */
+        /* ============================= */
+        #main-title {
+            color: darkred;
+            text-align: center;
+            border-bottom: 3px solid darkred;
+            padding-bottom: 10px;
+        }
+
+        /* ============================= */
+        /* 4. DESCENDANT SELECTOR        */
+        /* Selects elements inside       */
+        /* ============================= */
+        .content p {
+            color: green;
+            font-size: 16px;
+        }
+
+        /* ============================= */
+        /* 5. GROUP SELECTOR             */
+        /* Multiple elements together    */
+        /* ============================= */
+        h2, h3 {
+            color: #4a148c;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ID Selector -->
+    <h1 id="main-title">CSS Selectors Example</h1>
+
+    <!-- Class Selector -->
+    <div class="box">
+        <h2>Class Selector</h2>
+        <p>This box is styled using a class selector.</p>
+    </div>
+
+    <!-- Descendant Selector -->
+    <div class="box content">
+        <h3>Descendant Selector</h3>
+        <p>This paragraph is styled because it is inside .content</p>
+        <p>Descendant selector applies only to inner elements.</p>
+    </div>
+
+    <!-- Group Selector -->
+    <div class="box">
+        <h2>Group Selector</h2>
+        <h3>Both h2 and h3 share same style</h3>
+        <p>Group selector styles multiple elements at once.</p>
+    </div>
+
+</body>
+</html>

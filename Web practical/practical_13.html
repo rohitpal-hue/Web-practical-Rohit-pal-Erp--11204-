@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Function and Scope</title>
+</head>
+<body>
+
+<h2>User Defined Function and Scope</h2>
+
+<button onclick="myFunction()">Click Here</button>
+
+<p id="output"></p>
+
+<script>
+    var x = 10;
+
+    function myFunction() {
+        let y = 20;
+
+        const z = 30;
+
+        var result = x + y + z;
+
+        document.getElementById("output").innerHTML =
+        "Value of x (var): " + x + "<br>" +
+        "Value of y (let): " + y + "<br>" +
+        "Value of z (const): " + z + "<br>" +
+        "Sum = " + result;
+    }
+</script>
+
+</body>
+</html>

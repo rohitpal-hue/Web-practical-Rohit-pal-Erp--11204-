@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Manipulation</title>
+</head>
+<body>
+
+<h2>DOM Child Node Manipulation</h2>
+
+<button onclick="addElement()">Add Item</button>
+<button onclick="modifyElement()">Modify Item</button>
+<button onclick="removeElement()">Remove Item</button>
+
+<ul id="myList">
+    <li>Item 1</li>
+    <li>Item 2</li>
+</ul>
+
+<script>
+    function addElement() {
+        var ul = document.getElementById("myList");
+
+        var li = document.createElement("li");
+
+        li.textContent = "New Item";
+
+        ul.appendChild(li);
+    }
+
+    function modifyElement() {
+        var ul = document.getElementById("myList");
+
+        if (ul.firstChild) {
+            ul.firstChild.textContent = "Modified Item 1";
+        }
+    }
+
+    function removeElement() {
+        var ul = document.getElementById("myList");
+
+        if (ul.lastChild) {
+            ul.removeChild(ul.lastChild);
+        }
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Manipulation</title>
+</head>
+<body>
+
+<h2 id="heading">Welcome</h2>
+
+<p class="para">This is a paragraph</p>
+
+<button onclick="changeText()">Change Text</button>
+
+<script>
+    function changeText() {
+        // Using getElementById()
+        document.getElementById("heading").innerHTML =
+        "Text Changed using getElementById()";
+
+        // Using querySelector()
+        document.querySelector(".para").innerHTML =
+        "Text Changed using querySelector()";
+    }
+</script>
+
+</body>
+</html>

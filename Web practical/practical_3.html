@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Table Based Layout</title>
+</head>
+<body>
+
+<h2 align="center">Student Information Table</h2>
+
+<table border="1" width="70%" align="center" cellpadding="10" cellspacing="0">
+    
+    <!-- Table Caption -->
+    <caption><b>Student Details</b></caption>
+
+    <!-- Header Row -->
+    <tr align="center">
+        <th rowspan="2">Roll No</th>
+        <th rowspan="2">Name</th>
+        <th colspan="2">Marks</th>
+        <th rowspan="2">Grade</th>
+    </tr>
+
+    <!-- Sub Header Row -->
+    <tr align="center">
+        <th>Math</th>
+        <th>Science</th>
+    </tr>
+
+    <!-- Data Rows -->
+    <tr align="center">
+        <td>101</td>
+        <td align="left">Rohit Pal</td>
+        <td>85</td>
+        <td>90</td>
+        <td>A</td>
+    </tr>
+
+    <tr align="center">
+        <td>102</td>
+        <td align="left">Amit Kumar</td>
+        <td>78</td>
+        <td>82</td>
+        <td>B</td>
+    </tr>
+
+    <!-- Footer Row with merged cells -->
+    <tr align="center">
+        <td colspan="4"><b>Average Grade</b></td>
+        <td><b>A</b></td>
+    </tr>
+
+</table>
+
+</body>
+</html>
